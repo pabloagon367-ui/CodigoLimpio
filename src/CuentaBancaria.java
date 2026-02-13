@@ -1,7 +1,6 @@
 /*
-====================================================
+ 
 CLASE CuentaBancaria
-====================================================
 
 Esta clase representa una cuenta bancaria simple.
 
@@ -37,9 +36,8 @@ public class CuentaBancaria {
     }
 
     /*
-    ========================================
+    
     MÉTODO CONSULTA
-    ========================================
 
     Este método devuelve el saldo actual.
     No modifica el estado del objeto.
@@ -51,9 +49,8 @@ public class CuentaBancaria {
     }
 
     /*
-    ========================================
+
     MÉTODO COMANDO
-    ========================================
 
     Este método modifica el estado del objeto
     (reduce el saldo).

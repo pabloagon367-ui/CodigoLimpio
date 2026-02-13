@@ -1,7 +1,6 @@
 /*
-====================================================
+
 CLASE MAIN
-====================================================
 
 Esta clase contiene el método main, que es el punto
 de entrada del programa. Desde aquí probamos el
